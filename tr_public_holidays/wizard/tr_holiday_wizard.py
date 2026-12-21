@@ -78,10 +78,16 @@ class TrHolidayWizard(models.TransientModel):
                 return (leave.tr_holiday_key or leave.name in ODOO_FEASTS) and \
                     local_day(leave).year in years and local_day(leave) not in lawful_days
 
+            def label(leave):  # Odoo names its own records in English only
+                if self.name_language != 'tr' or leave.name not in ODOO_FEASTS:
+                    return leave.name
+                feast = 'Ramazan Bayramı' if leave.name.startswith('Ramadan') else 'Kurban Bayramı'
+                return f"{feast} (Odoo'nun kaydı)"
+
             wrong = existing.filtered(is_wrong)
             kept = existing - wrong
             plan += [
-                {'company': company, 'day': local_day(leave), 'state': 'remove', 'name': leave.name, 'leaves': leave}
+                {'company': company, 'day': local_day(leave), 'state': 'remove', 'name': label(leave), 'leaves': leave}
                 for leave in wrong
             ]
             for holiday in wanted:

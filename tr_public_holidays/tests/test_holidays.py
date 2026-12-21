@@ -143,6 +143,8 @@ class TestTurkishHolidays(TurkishHolidaysCase):
             self.full_day(date(2027, 3, 10), 'Ramadan Feast (Tentative Date)'),
             self.full_day(date(2027, 3, 11), 'Ramadan Feast Holiday (Tentative Date)'),
             self.full_day(date(2027, 3, 12), 'Ramadan Feast Holiday (Tentative Date)')])
+        lines = self.open('2027', name_language='tr').save().line_ids
+        self.assertEqual(lines.filtered(lambda l: l.day == date(2027, 3, 12)).name, "Ramazan Bayramı (Odoo'nun kaydı)")
         moved = self.Leaves.create(self.full_day(date(2027, 6, 2), 'Eski tarih', '2027:kurban-1'))
         company_day = self.Leaves.create(self.full_day(date(2027, 6, 21), 'Kuruluş yıldönümü'))
         self.apply('2027')

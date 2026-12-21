@@ -1,6 +1,6 @@
 {
     'name': 'Türkiye Public Holidays',
-    'version': '20.0.1.0.0',
+    'version': '20.0.1.0.1',
     'summary': 'Turkish national and religious holidays with half days, for every working schedule',
     'author': 'Abdullah Kara',
     'website': 'https://github.com/pirumar/odoo-tr-public-holidays',
