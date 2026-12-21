@@ -1,0 +1,3 @@
+id,name,model_id,group_id/id,operation,domain
+access_tr_holiday_wizard,Turkish holidays dialog,tr.holiday.wizard,hr_holidays.group_hr_holidays_manager,crud,
+access_tr_holiday_wizard_line,Turkish holidays dialog line,tr.holiday.wizard.line,hr_holidays.group_hr_holidays_manager,crud,

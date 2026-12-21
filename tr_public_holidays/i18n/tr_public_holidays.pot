@@ -1,0 +1,295 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* tr_public_holidays
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261215\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 10:14+0000\n"
+"PO-Revision-Date: 2026-12-21 10:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: tr_public_holidays
+#: model:ir.model,name:tr_public_holidays.model_tr_holiday_wizard
+#: model:ir.ui.menu,name:tr_public_holidays.menu_tr_holiday_wizard
+msgid "Add Turkish Public Holidays"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__affected_count
+msgid "Affected Count"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields.selection,name:tr_public_holidays.selection__tr_holiday_wizard_line__state__present
+msgid "Already there"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields.selection,name:tr_public_holidays.selection__tr_holiday_wizard_line__state__rename
+msgid "Already there, to rename"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__selected
+#: model_terms:ir.ui.view,arch_db:tr_public_holidays.tr_holiday_wizard_form
+msgid "Apply"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__company_ids
+msgid "Companies"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__company_id
+msgid "Company"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__create_uid
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__create_date
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__day
+msgid "Date"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model_terms:ir.ui.view,arch_db:tr_public_holidays.tr_holiday_wizard_form
+msgid "Discard"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_load_public_holiday_wizard__display_name
+#: model:ir.model.fields,field_description:tr_public_holidays.field_resource_calendar_leaves__display_name
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__display_name
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model_terms:ir.ui.view,arch_db:tr_public_holidays.tr_holiday_wizard_form
+msgid ""
+"Diyanet has not announced its calendar for the dates in italics yet. They "
+"are calculated and may move by a day."
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields.selection,name:tr_public_holidays.selection__tr_holiday_wizard__name_language__en
+msgid "English"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__year_from
+msgid "From"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__half
+msgid "Half Day"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__half_days
+msgid "Half days from 13:00"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__has_partial
+msgid "Has Partial"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__name
+msgid "Holiday"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__name_language
+msgid "Holiday Names"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_load_public_holiday_wizard__id
+#: model:ir.model.fields,field_description:tr_public_holidays.field_resource_calendar_leaves__id
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__id
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__id
+msgid "ID"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__write_uid
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__write_date
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,help:tr_public_holidays.field_tr_holiday_wizard__saturdays
+msgid ""
+"Law No. 2429 makes the Saturday a holiday when a holiday ends on Friday "
+"evening. Useful if your working hours include Saturday."
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__line_ids
+msgid "Line"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__tentative
+msgid "Not Announced"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model_terms:ir.ui.view,arch_db:tr_public_holidays.tr_holiday_wizard_form
+msgid "Odoo recomputes their duration and notifies the employees."
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields.selection,name:tr_public_holidays.selection__tr_holiday_wizard_line__state__replace
+msgid "Partly covered, can be replaced"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields.selection,name:tr_public_holidays.selection__tr_holiday_wizard_line__state__partial
+msgid "Partly covered, check by hand"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model,name:tr_public_holidays.model_load_public_holiday_wizard
+msgid "Public Holiday Preview Wizard"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model,name:tr_public_holidays.model_resource_calendar_leaves
+msgid "Resource Time Off Detail"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__saturdays
+msgid "Saturday after a Friday holiday"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model_terms:ir.ui.view,arch_db:tr_public_holidays.tr_holiday_wizard_form
+msgid ""
+"Select a line to replace that record with one that applies to every "
+"schedule."
+msgstr ""
+
+#. module: tr_public_holidays
+#. odoo-python
+#: code:addons/tr_public_holidays/wizard/tr_holiday_wizard.py:0
+msgid "Select at least one holiday."
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__selected_count
+msgid "Selected Count"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model_terms:ir.ui.view,arch_db:tr_public_holidays.tr_holiday_wizard_form
+msgid ""
+"Some holidays are only partly covered by an existing record: it belongs to a"
+" single working schedule or leaves working hours open."
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__state
+msgid "Status"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__tentative
+msgid "Tentative"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,help:tr_public_holidays.field_tr_holiday_wizard__half_days
+msgid "The eve of both religious feasts and 28 October."
+msgstr ""
+
+#. module: tr_public_holidays
+#: model_terms:ir.ui.view,arch_db:tr_public_holidays.tr_holiday_wizard_form
+msgid "Time off requests on the selected days:"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard__year_to
+msgid "To"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields.selection,name:tr_public_holidays.selection__tr_holiday_wizard_line__state__add
+msgid "To add"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields.selection,name:tr_public_holidays.selection__tr_holiday_wizard__name_language__tr
+msgid "Turkish"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_resource_calendar_leaves__tr_holiday_key
+msgid "Turkish Holiday"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model,name:tr_public_holidays.model_tr_holiday_wizard_line
+msgid "Turkish Public Holiday to Add"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.actions.act_window,name:tr_public_holidays.action_tr_holiday_wizard
+#: model_terms:ir.ui.view,arch_db:tr_public_holidays.tr_holiday_wizard_form
+msgid "Turkish Public Holidays"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.module.module,summary:base.module_tr_public_holidays
+msgid ""
+"Turkish national and religious holidays with half days, for every working "
+"schedule"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.module.module,shortdesc:base.module_tr_public_holidays
+msgid "Türkiye Public Holidays"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__weekday
+msgid "Weekday"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields,field_description:tr_public_holidays.field_tr_holiday_wizard_line__wizard_id
+msgid "Wizard"
+msgstr ""
+
+#. module: tr_public_holidays
+#: model:ir.model.fields.selection,name:tr_public_holidays.selection__tr_holiday_wizard_line__state__remove
+msgid "Wrong date, to remove"
+msgstr ""
