@@ -2,7 +2,7 @@
     'name': 'Türkiye Public Holidays',
     'version': '19.0.1.0.1',
     'summary': 'Turkish national and religious holidays with half days, for every working schedule',
-    'author': 'Abdullah Kara',
+    'author': 'Pirumar',
     'website': 'https://github.com/pirumar/odoo-tr-public-holidays',
     'support': 'info@muglateknoloji.com',
     'license': 'LGPL-3',
